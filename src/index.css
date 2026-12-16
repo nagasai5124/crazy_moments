@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --bg-color: #FFF5F7;
+  --accent-color: #F472B6;
+  --accent-soft: #FCE7F3;
+  --text-color: #4A2535;
+  --tape-color: #F9A8D4;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  background-image: radial-gradient(var(--accent-color) 0.85px, transparent 0.85px);
+  background-size: 24px 24px;
+  transition: background-color 0.4s ease, color 0.4s ease;
+  min-height: 100dvh;
+}
+
+.font-serif-display {
+  font-family: 'Fraunces', serif;
+}
+
+.font-handwriting {
+  font-family: 'Caveat', cursive;
+}
+
+.washi-tape {
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--tape-color),
+    var(--tape-color) 6px,
+    rgba(255, 255, 255, 0.45) 6px,
+    rgba(255, 255, 255, 0.45) 12px
+  );
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  clip-path: polygon(
+    0% 0%, 100% 0%, 98% 25%, 100% 50%, 98% 75%, 100% 100%,
+    0% 100%, 2% 75%, 0% 50%, 2% 25%
+  );
+}
+
+.polaroid-card {
+  background: #FFFFFF;
+  box-shadow: 0 12px 28px -8px rgba(74, 37, 53, 0.14), 0 2px 6px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+
+@media (hover: hover) {
+  .polaroid-card:hover {
+    transform: translateY(-6px) rotate(0deg) scale(1.02) !important;
+    box-shadow: 0 20px 36px -10px rgba(74, 37, 53, 0.22);
+    z-index: 20;
+  }
+}
